@@ -1,0 +1,1 @@
+Project is a web application that fetches and displays images from the Unsplash API. Users can browse galaxy photos, save their favorites to local storage, and toggle between viewing search results and their saved collection. The interface features a responsive design with loading animations and smooth transitions for an enhanced user experience.
